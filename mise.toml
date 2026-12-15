@@ -1,0 +1,5 @@
+# 使い方: mise bootstrap --from https://github.com/canoypa/claude.md --yes
+# 最新のコミットを反映するには --update を付ける。
+
+[dotfiles]
+"~/.claude/rules/change-reason.md" = { source = "user/rules/change-reason.md" }
