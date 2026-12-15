@@ -2,4 +2,5 @@
 # 最新のコミットを反映するには --update を付ける。
 
 [dotfiles]
-"~/.claude/rules/change-reason.md" = { source = "user/rules/change-reason.md" }
+"~/.claude/rules/git.md" = { source = "user/rules/git.md" }
+"~/.claude/rules/code.md" = { source = "user/rules/code.md" }
