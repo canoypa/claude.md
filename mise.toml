@@ -4,3 +4,4 @@
 [dotfiles]
 "~/.claude/rules/git.md" = { source = "user/rules/git.md" }
 "~/.claude/rules/code.md" = { source = "user/rules/code.md" }
+"~/.claude/rules/work.md" = { source = "user/rules/work.md" }
