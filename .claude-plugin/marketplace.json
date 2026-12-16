@@ -7,7 +7,7 @@
     {
       "name": "own",
       "source": "./plugins/own",
-      "description": "PR や issue などの作業手順の skill"
+      "description": "コミット、コード、文章、PR などの作業の決まりと手順の skill"
     }
   ]
 }

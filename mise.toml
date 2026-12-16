@@ -1,6 +1,0 @@
-# 使い方: mise bootstrap --from https://github.com/canoypa/claude.md --yes
-# 最新のコミットを反映するには --update を付ける。
-
-[dotfiles]
-"~/.claude/rules/git.md" = { source = "user/rules/git.md" }
-"~/.claude/rules/code.md" = { source = "user/rules/code.md" }
