@@ -1,0 +1,13 @@
+{
+  "name": "own",
+  "owner": {
+    "name": "canoypa"
+  },
+  "plugins": [
+    {
+      "name": "own",
+      "source": "./plugins/own",
+      "description": "PR や issue などの作業手順の skill"
+    }
+  ]
+}
