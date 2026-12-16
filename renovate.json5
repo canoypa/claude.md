@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":semanticCommitTypeAll(chore)",
+    "security:minimumReleaseAgeNpm",
+    "customManagers:githubActionsVersions"
+  ],
+  "labels": ["dependencies"],
+  "packageRules": [
+    {
+      "description": "パッチ更新の自動マージ",
+      "matchUpdateTypes": ["patch", "digest"],
+      "automerge": true
+    }
+  ]
+}
