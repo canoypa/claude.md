@@ -1,5 +1,5 @@
 [tools]
-"aqua:anthropics/claude-code" = "2.1.348"
+"aqua:anthropics/claude-code" = "2.1.353"
 
 [settings]
 lockfile_platforms = ["linux-x64", "macos-arm64"]
